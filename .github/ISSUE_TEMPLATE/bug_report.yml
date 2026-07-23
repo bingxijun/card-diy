@@ -1,0 +1,61 @@
+name: Bug report
+description: Report a reproducible editor, rendering, export, or mobile WebView problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Card DIY. Please remove personal information from screenshots before uploading them.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the visible problem and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open…
+        2. Select…
+        3. Switch to…
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did it happen?
+      options:
+        - Standard desktop browser
+        - Standard mobile browser
+        - Xiaohongshu Mini Tool preview
+        - Xiaohongshu published Mini Tool
+        - Generated front/back image
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15 / iOS 26 / Xiaohongshu 9.x
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, recordings, or console output
+      description: Drag files here. Remove private card content first.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched for an existing issue.
+          required: true
+        - label: I removed private information from attachments.
+          required: true
+

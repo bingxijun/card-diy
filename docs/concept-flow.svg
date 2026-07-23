@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Card DIY concept workflow</title>
+  <desc id="desc">A four-step workflow showing how Card DIY moves from personal content to safe layout, interactive 3D presentation, and double-sided export.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08090b"/>
+      <stop offset="0.55" stop-color="#101216"/>
+      <stop offset="1" stop-color="#070809"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20242b"/>
+      <stop offset="1" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0.32" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.67" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#d9ff43"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .label { font-size: 17px; font-weight: 800; letter-spacing: 0.18em; fill: #d9ff43; }
+      .heading { font-size: 34px; font-weight: 850; letter-spacing: -0.035em; fill: #f7f7f3; }
+      .body { font-size: 18px; font-weight: 520; fill: #aeb1b7; }
+      .micro { font-size: 13px; font-weight: 750; letter-spacing: 0.12em; fill: #7f838c; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" rx="44" fill="url(#bg)"/>
+  <path d="M0 760 C310 620 470 850 760 710 C1030 580 1220 720 1600 510 L1600 900 L0 900 Z" fill="#d9ff43" opacity="0.035"/>
+  <circle cx="1340" cy="135" r="210" fill="#d9ff43" opacity="0.025"/>
+  <circle cx="220" cy="720" r="260" fill="#ff2442" opacity="0.025"/>
+
+  <g class="sans">
+    <g transform="translate(76 64)">
+      <rect x="0" y="0" width="48" height="48" rx="12" fill="#bfc2c4"/>
+      <path d="M18 7 H36 A28 28 0 0 1 36 41 H18 Z" fill="#ff2442"/>
+      <path d="M27 18 H35 A10 10 0 0 1 35 30 H27 Z" fill="#ffffff"/>
+      <text x="68" y="24" class="heading" font-size="26">CARD DIY</text>
+      <text x="68" y="49" class="micro">FROM PERSONAL IDEA TO INTERACTIVE CARD</text>
+    </g>
+
+    <text x="76" y="188" class="heading" font-size="48">One local-first workflow.</text>
+    <text x="76" y="232" class="body" font-size="22">Design both sides, protect the layout, explore the object, and export.</text>
+
+    <g transform="translate(76 315)">
+      <rect width="300" height="350" rx="28" fill="#15181d" stroke="#2a2e35"/>
+      <text x="28" y="48" class="label">01 / PERSONALIZE</text>
+      <circle cx="62" cy="108" r="27" fill="#d9ff43"/>
+      <circle cx="62" cy="108" r="12" fill="#121418"/>
+      <rect x="106" y="89" width="128" height="13" rx="6.5" fill="#f7f7f3"/>
+      <rect x="106" y="113" width="86" height="9" rx="4.5" fill="#747983"/>
+      <rect x="28" y="158" width="244" height="112" rx="18" fill="#22262d"/>
+      <path d="M44 244 L101 188 L142 225 L178 193 L256 254 H44 Z" fill="#5c6470"/>
+      <circle cx="226" cy="186" r="16" fill="#ff2442"/>
+      <text x="28" y="309" class="heading">Make it yours</text>
+      <text x="28" y="337" class="body">Text · color · images · logo</text>
+    </g>
+
+    <path d="M394 490 H455" fill="none" stroke="#d9ff43" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g transform="translate(474 315)">
+      <rect width="300" height="350" rx="28" fill="#15181d" stroke="#2a2e35"/>
+      <text x="28" y="48" class="label">02 / ARRANGE</text>
+      <rect x="42" y="86" width="216" height="146" rx="18" fill="#f3f3ef"/>
+      <rect x="58" y="104" width="81" height="12" rx="6" fill="#15181d"/>
+      <rect x="58" y="128" width="122" height="8" rx="4" fill="#747983"/>
+      <rect x="58" y="156" width="76" height="54" rx="10" fill="#d9ff43"/>
+      <rect x="150" y="156" width="91" height="12" rx="6" fill="#15181d"/>
+      <rect x="150" y="179" width="69" height="8" rx="4" fill="#747983"/>
+      <circle cx="42" cy="86" r="8" fill="#ff2442"/>
+      <circle cx="258" cy="86" r="8" fill="#ff2442"/>
+      <circle cx="42" cy="232" r="8" fill="#ff2442"/>
+      <circle cx="258" cy="232" r="8" fill="#ff2442"/>
+      <text x="28" y="309" class="heading">Move with safety</text>
+      <text x="28" y="337" class="body">Portrait · landscape · guard</text>
+    </g>
+
+    <path d="M792 490 H853" fill="none" stroke="#d9ff43" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g transform="translate(872 315)">
+      <rect width="300" height="350" rx="28" fill="#15181d" stroke="#2a2e35"/>
+      <text x="28" y="48" class="label">03 / INTERACT</text>
+      <g transform="translate(50 82) rotate(-7 100 86)" filter="url(#shadow)">
+        <rect width="200" height="172" rx="20" fill="url(#card)" stroke="#555c66"/>
+        <rect x="19" y="22" width="78" height="11" rx="5.5" fill="#d9ff43"/>
+        <rect x="19" y="46" width="130" height="8" rx="4" fill="#f7f7f3"/>
+        <rect x="19" y="70" width="162" height="64" rx="12" fill="#d9ff43" opacity="0.78"/>
+        <circle cx="147" cy="101" r="22" fill="#20242b"/>
+        <path d="M-25 175 L210 -12 L235 16 L0 202 Z" fill="url(#shine)"/>
+      </g>
+      <path d="M42 154 C14 115 15 76 48 52" fill="none" stroke="#d9ff43" stroke-width="3" stroke-dasharray="7 8"/>
+      <path d="M256 77 C286 109 286 148 263 177" fill="none" stroke="#d9ff43" stroke-width="3" stroke-dasharray="7 8"/>
+      <text x="28" y="309" class="heading">Feel the object</text>
+      <text x="28" y="337" class="body">Tilt · reflection · swipe flip</text>
+    </g>
+
+    <path d="M1190 490 H1251" fill="none" stroke="#d9ff43" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <g transform="translate(1270 315)">
+      <rect width="254" height="350" rx="28" fill="#15181d" stroke="#2a2e35"/>
+      <text x="28" y="48" class="label">04 / EXPORT</text>
+      <g transform="translate(31 83)">
+        <rect x="0" y="0" width="88" height="152" rx="15" fill="#f3f3ef"/>
+        <rect x="13" y="18" width="61" height="8" rx="4" fill="#16181c"/>
+        <rect x="13" y="39" width="61" height="66" rx="9" fill="#d9ff43"/>
+        <rect x="13" y="119" width="45" height="7" rx="3.5" fill="#555b65"/>
+        <circle cx="77" cy="12" r="12" fill="#d9ff43"/>
+        <path d="M72 12 L76 16 L83 8" fill="none" stroke="#15181d" stroke-width="3"/>
+        <rect x="104" y="0" width="88" height="152" rx="15" fill="#f3f3ef"/>
+        <rect x="117" y="18" width="61" height="8" rx="4" fill="#16181c"/>
+        <circle cx="148" cy="65" r="26" fill="#ff2442"/>
+        <rect x="117" y="119" width="45" height="7" rx="3.5" fill="#555b65"/>
+        <circle cx="181" cy="12" r="12" fill="#d9ff43"/>
+        <path d="M176 12 L180 16 L187 8" fill="none" stroke="#15181d" stroke-width="3"/>
+      </g>
+      <text x="28" y="309" class="heading">Keep both sides</text>
+      <text x="28" y="337" class="body">Canvas · clean screenshot</text>
+    </g>
+
+    <g transform="translate(76 748)">
+      <rect width="1448" height="86" rx="24" fill="#101317" stroke="#282c32"/>
+      <circle cx="42" cy="43" r="9" fill="#d9ff43" filter="url(#glow)"/>
+      <text x="68" y="37" class="micro">LOCAL-FIRST CREATOR TOOL</text>
+      <text x="68" y="62" class="body">Your profile, images, and layout stay on the device.</text>
+      <text x="1374" y="37" text-anchor="end" class="micro">REACT · CANVAS 2D · POINTER EVENTS</text>
+      <text x="1374" y="62" text-anchor="end" class="body">No account · no backend · no tracking</text>
+    </g>
+  </g>
+</svg>
